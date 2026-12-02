@@ -23,5 +23,8 @@
 
 `f(x) = 2x³ + 2x² − 4x + 5`
 
+**Исходный код программы**
+[Открыть main.c](src/main.c)
+
 ### Отчёт
 [Overleaf — отчёт по лабораторной работе](https://www.overleaf.com/project/6b0a841ec183751a49ef7328/share#334f9579fb2803434156c790a68efd24a8a3206d8b7cfd97)
