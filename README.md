@@ -1,4 +1,8 @@
 <div align="center">
+  <img src="banner.png" width="600" alt="University Laboratory">
+</div>
+
+<br>
 
 # Лабораторные работы
 
