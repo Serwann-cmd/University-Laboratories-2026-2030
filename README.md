@@ -45,7 +45,7 @@
 | Категория | Планируемый набор |
 |---|---|
 | Языки программирования | Python, C, C++, Pascal |
-| Инструменты | Git, Git Bash, GitHub |
+| Инструменты | Git, Git Bash, GitHub, Visual Studio, Visual Studio Code  |
 
 Фактически использованный язык указывается в таблице у каждой работы. Список пополняется по мере появления новых языков и инструментов.
 
@@ -60,7 +60,7 @@
 
 | № | Тема | Язык / технология | Статус |
 |:-:|---|---|:-:|
-| 1 | Языки программирования Pascal и C | C, Pascal / Visual Studio Code | ✅ |
+| 1 | [Языки программирования Pascal и C](Programming/Course-1/Semester-1/Lab-01/README.md) | C, Pascal / Visual Studio Code | ✅ |
 | 2 | Работа с массивами | C, Pascal, Python / Visual Studio Code | 🔄 |
 | 3 | [Изучение базовых принципов организации процедур и функций](Programming/Course-1/Semester-1/Lab-03/README.md) | C / Visual Studio Code | 🔄 |
 | 4 | — | — | ⏳ |
