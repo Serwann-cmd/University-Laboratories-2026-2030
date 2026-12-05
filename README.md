@@ -61,7 +61,7 @@
 | № | Тема | Язык / технология | Статус |
 |:-:|---|---|:-:|
 | 1 | [Языки программирования Pascal и C](Programming/Course-1/Semester-1/Lab-01/README.md) | C, Pascal / Visual Studio Code | ✅ |
-| 2 | Работа с массивами | C, Pascal, Python / Visual Studio Code | 🔄 |
+| 2 | [Работа с массивами](Programming/Course-1/Semester-1/Lab-02/README.md) | C, Pascal, Python / Visual Studio Code | 🔄 |
 | 3 | [Изучение базовых принципов организации процедур и функций](Programming/Course-1/Semester-1/Lab-03/README.md) | C / Visual Studio Code | 🔄 |
 | 4 | — | — | ⏳ |
 
