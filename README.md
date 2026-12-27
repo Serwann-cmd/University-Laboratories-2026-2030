@@ -201,14 +201,14 @@
 <details>
 <summary><b>1 курс, 1 семестр</b></summary>
 
-| № | Тема | Язык / технология | Статус |
+|  №  | Тема | Язык / технология | Статус |
 |:-:|---|---|:-:|
 | 1 | [Системы счисления](Informatics/Course-1/Semester-1/Lab-01/README.md) | — | ✅ |
 | 2 | [Блиц по системам счисления](Informatics/Course-1/Semester-1/Lab-02/README.md) | — | ✅ |
 | 3 | [Системы счисления. Применение систем счисления в программировании](Informatics/Course-1/Semester-1/Lab-03/README.md) | Pascal, C | ✅ |
 | 4 | [Кодирование информации](Informatics/Course-1/Semester-1/Lab-04/README.md) | C, Python | 🔄 |
 | 5 | [Представление числовой информации. Форматы с плавающей точкой](Informatics/Course-1/Semester-1/Lab-05/README.md) | Python | 🔄 |
-| 6-7 | Реализация булевых функций с использованием ТТЛ микросхем | — | 🔄 |
+| 6-7 | [Реализация булевых функций с использованием ТТЛ микросхем](Informatics/Course-1/Semester-1/Lab-06-07/README.md) | — | 🔄 |
 
 </details>
 
