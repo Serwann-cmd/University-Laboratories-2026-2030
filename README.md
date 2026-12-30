@@ -63,7 +63,7 @@
 |:-:|---|---|:-:|
 | 1 | [Языки программирования Pascal и C](Programming/Course-1/Semester-1/Lab-01/README.md) | C, Pascal / Visual Studio Code | ✅ |
 | 2 | [Работа с массивами](Programming/Course-1/Semester-1/Lab-02/README.md) | C, Pascal, Python / Visual Studio Code | ✅ |
-| 3 | [Изучение базовых принципов организации процедур и функций](Programming/Course-1/Semester-1/Lab-03/README.md) | C / Visual Studio Code | 🔄 |
+| 3 | [Изучение базовых принципов организации процедур и функций](Programming/Course-1/Semester-1/Lab-03/README.md) | C / Visual Studio Code | ✅ |
 | 4 | [Реализация элементарных структур данных на основе динамической памяти](Programming/Course-1/Semester-1/Lab-04/README.md) | Pascal / Visual Studio Code | 🔄 |
 
 </details>
@@ -206,9 +206,9 @@
 | 1 | [Системы счисления](Informatics/Course-1/Semester-1/Lab-01/README.md) | — | ✅ |
 | 2 | [Блиц по системам счисления](Informatics/Course-1/Semester-1/Lab-02/README.md) | — | ✅ |
 | 3 | [Системы счисления. Применение систем счисления в программировании](Informatics/Course-1/Semester-1/Lab-03/README.md) | Pascal, C | ✅ |
-| 4 | [Кодирование информации](Informatics/Course-1/Semester-1/Lab-04/README.md) | C, Python | 🔄 |
-| 5 | [Представление числовой информации. Форматы с плавающей точкой](Informatics/Course-1/Semester-1/Lab-05/README.md) | Python | 🔄 |
-| 6-7 | [Реализация булевых функций с использованием ТТЛ микросхем](Informatics/Course-1/Semester-1/Lab-06-07/README.md) | — | 🔄 |
+| 4 | [Кодирование информации](Informatics/Course-1/Semester-1/Lab-04/README.md) | C, Python | ✅ |
+| 5 | [Представление числовой информации. Форматы с плавающей точкой](Informatics/Course-1/Semester-1/Lab-05/README.md) | Python | ✅ |
+| 6-7 | [Реализация булевых функций с использованием ТТЛ микросхем](Informatics/Course-1/Semester-1/Lab-06-07/README.md) | — | ✅ |
 
 </details>
 
